@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="20dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- ========== 头像区域 ========== -->
+        <ImageView
+            android:id="@+id/iv_img"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/default_avatar"
+            android:scaleType="centerCrop"/>
+
+<!--        <TextView-->
+<!--            android:id="@+id/tv_avatar_hint"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_below="@id/iv_img"-->
+<!--            android:layout_centerHorizontal="true"-->
+<!--            android:layout_marginTop="8dp"-->
+<!--            android:text="点击更换头像"-->
+<!--            android:textColor="#999999"-->
+<!--            android:textSize="13sp" />-->
+
+        <!-- ========== 分割线 ========== -->
+        <View
+            android:id="@+id/divider1"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_below="@id/iv_img"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp"
+            android:background="#E0E0E0" />
+
+        <!-- ========== 姓名 ========== -->
+        <TextView
+            android:id="@+id/tv_name_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/divider1"
+            android:text="姓名"
+            android:textColor="#333333"
+            android:textSize="15sp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_name"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/tv_name_label"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="请输入您的姓名"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:textSize="15sp" />
+
+        <!-- ========== 性别 ========== -->
+        <TextView
+            android:id="@+id/tv_gender_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/et_name"
+            android:text="性别"
+            android:textColor="#333333"
+            android:textSize="15sp"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rg_gender"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/tv_gender_label"
+            android:layout_marginBottom="16dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <RadioButton
+                android:id="@+id/rb_male"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="男"
+                android:textSize="15sp" />
+
+            <RadioButton
+                android:id="@+id/rb_female"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="女"
+                android:textSize="15sp" />
+        </RadioGroup>
+
+        <!-- ========== 生日 ========== -->
+        <TextView
+            android:id="@+id/tv_birthday_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rg_gender"
+            android:text="生日"
+            android:textColor="#333333"
+            android:textSize="15sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tv_birthday"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_below="@id/tv_birthday_label"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_bg"
+            android:gravity="center_vertical"
+            android:paddingLeft="12dp"
+            android:text="请选择您的生日"
+            android:textColor="#999999"
+            android:textSize="15sp" />
+
+        <!-- ========== 爱好 ========== -->
+        <TextView
+            android:id="@+id/tv_hobby_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_birthday"
+            android:text="爱好（可多选）"
+            android:textColor="#333333"
+            android:textSize="15sp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/hobby"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_hobby_label"
+            android:layout_marginBottom="20dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <CheckBox
+                android:id="@+id/cb_swim"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="游泳"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cb_sing"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="唱歌"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cb_draw"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="画画"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cb_dance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="跳舞"
+                android:layout_marginRight="5dp"
+                android:textSize="14sp" />
+
+            <CheckBox
+                android:id="@+id/cb_game"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="游戏"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- ========== 分割线 ========== -->
+        <View
+            android:id="@+id/divider2"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_below="@id/hobby"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="24dp"
+            android:background="#E0E0E0" />
+
+        <!-- ========== 保存按钮 ========== -->
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/divider2"
+            android:layout_marginLeft="30dp"
+            android:layout_marginRight="30dp"
+            android:background="@drawable/btn_save_bg"
+            android:text="保存信息"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp" />
+
+    </RelativeLayout>
+</ScrollView>

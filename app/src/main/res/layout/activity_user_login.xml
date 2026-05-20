@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/iv_logo"
+        android:layout_width="180dp"
+        android:layout_height="60dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:src="@drawable/logo"
+        android:scaleType="fitStart" />
+
+    <EditText
+        android:id="@+id/et_phone"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_logo"
+        android:layout_alignParentLeft="true"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="10dp"
+        android:background="@drawable/editext_selector"
+        android:enabled="true"
+        android:hint="请输入手机号："
+        android:inputType="number"
+        android:maxLength="11"/>
+
+    <Button
+        android:id="@+id/btn_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/et_phone"
+        android:layout_alignBottom="@id/et_phone"
+        android:layout_toRightOf="@id/et_phone"
+        android:layout_alignBaseline="@id/et_phone"
+        android:text="获取验证码"
+        android:padding="2dp"
+        android:enabled="true" />
+
+    <EditText
+        android:id="@+id/et_code"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_phone"
+        android:layout_alignLeft="@id/et_phone"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/editext_selector"
+        android:hint="请输入验证码："
+        android:enabled="true"
+        android:inputType="number" />
+
+    <CheckBox
+        android:id="@+id/ck_system"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_code"
+        android:layout_alignLeft="@id/et_phone"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="5dp"
+        android:checked="false"
+        android:padding="5dp"
+        android:text="保存登录信息"
+        android:textColor="@color/black"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btn_login"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ck_system"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:enabled="true"
+        android:text="登录" />
+
+</RelativeLayout>

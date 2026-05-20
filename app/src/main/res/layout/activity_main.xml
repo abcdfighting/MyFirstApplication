@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+<!--    android:gravity="center">-->
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:id="@+id/tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/long_description"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btn_redirct"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_height="wrap_content"
+        android:text="跳转"/>
+
+
+    <Button
+        android:layout_marginTop="20dp"
+        android:id="@+id/btn_click"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/toast_text"
+        android:layout_gravity="center_horizontal|bottom"
+        android:paddingLeft="30dp"
+        android:paddingRight="30dp"
+        android:textColor="?android:attr/textColorPrimaryInverse"
+        android:backgroundTint="@color/btn_color"/>
+
+</LinearLayout>

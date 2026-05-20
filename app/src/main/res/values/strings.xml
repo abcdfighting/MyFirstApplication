@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">zx设计</string>
+    <string name="long_description">基于安卓系统的App开发主要有两大技术路线，分别是原生开发和混合开发。
+        原生开发指的是在移动平台上利用官方提供的编程语言（例如Java、Kotlin等）、开发工具包（SDK）、开发环境（AndroidStudio）进行App开发；
+        混合开发指的是结合原生与H5技术开发混合应用，也就是将部分App页面改成内嵌的网页，这样无须升级App、只要覆盖服务器上的网页，即可动态更新App页面。
+        不管是原生开发还是混合开发，都要求掌握Android Studio的开发技能，因为混合开发本质上依赖于原生开发，
+        如果没有原生开发的皮，哪里还有混合开发的毛呢？单就原生开发而言，又涉及多种编程语言，包括Java、Kotlin、C/C++、XML等，详细说明如下。</string>
+    <string name="toast_text">点击可打印日志</string>
+    <string name="selfintroduction">自我介绍自我介绍自我介绍\n
+    自我介绍\n
+    自我介绍</string>
+    <string name="first_short">first</string>
+    <string name="first_long">快捷方式一</string>
+    <string name="second_short">second</string>
+    <string name="second_long">快捷方式二</string>
+    <string name="third_short">third</string>
+    <string name="third_long">快捷方式三</string>
+</resources>
